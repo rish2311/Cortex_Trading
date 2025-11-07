@@ -1,0 +1,4 @@
+# Cloudflare Worker local development variables
+CONVEX_URL=
+ZERODHA_API_KEY=
+STRIPE_SECRET_KEY=

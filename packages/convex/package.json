@@ -1,0 +1,11 @@
+{
+  "name": "@cortex/convex",
+  "private": true,
+  "scripts": {
+    "dev": "convex dev",
+    "deploy": "convex deploy"
+  },
+  "dependencies": {
+    "convex": "^1.0.0"
+  }
+}
